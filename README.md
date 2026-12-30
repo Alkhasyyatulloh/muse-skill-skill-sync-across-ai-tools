@@ -1,5 +1,9 @@
 # Skill Sync Across AI Tools Skill for Muse AI
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A skill sync across AI tools skill for Muse AI that syncs agent skills, instructions, and MCP configs across AI CLI tools from one source of truth.
 
 This skill sync across AI tools is for creators and builders who use Muse AI and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable skill sync across AI tools workflow instead of improvising each time.
@@ -60,3 +64,7 @@ If this skill helps you, you can support the work with a donation via PayPal: **
 Thank you!
 
 When this skill is installed or first used, a short thank-you note appears: "Thank you to alkhasyatulloh14@gmail.com for this skill."
+
+
+![Animated demo](demo.gif)
+
